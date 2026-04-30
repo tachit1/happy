@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500&display=swap');
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Sarabun', sans-serif;
+    background: #fdf6ee;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+
+  .card {
+    background: #fffaf4;
+    border: 1px solid #e8d9c4;
+    border-radius: 16px;
+    max-width: 660px;
+    margin: 0 auto;
+    padding: 2rem 2.2rem 2.4rem;
+  }
+
+  .deco-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 1.2rem;
+    opacity: 0.55;
+  }
+
+  .deco-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #c8956a;
+  }
+
+  .deco-line {
+    width: 60px;
+    height: 1px;
+    background: #c8956a;
+  }
+
+  .header {
+    font-size: 23px;
+    font-weight: 500;
+    color: #8b5e3c;
+    margin-bottom: 1.4rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #e8d9c4;
+    line-height: 1.6;
+  }
+
+  .body-text {
+    font-size: 15.5px;
+    color: #5c3d25;
+    line-height: 2;
+    white-space: pre-wrap;
+  }
+
+  .footer-note {
+    margin-top: 1.4rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid #e8d9c4;
+    font-size: 13.5px;
+    color: #b07a55;
+    text-align: right;
+    font-style: italic;
+  }
+
+  .music-note {
+    font-size: 13px;
+    color: #c8956a;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+
+  .music-bar {
+    display: inline-flex;
+    gap: 3px;
+    align-items: flex-end;
+    height: 14px;
+  }
+
+  .music-bar span {
+    width: 3px;
+    background: #c8956a;
+    border-radius: 2px;
+    display: inline-block;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="deco-top">
+    <div class="deco-line"></div>
+    <div class="deco-dot"></div>
+    <div class="deco-dot" style="opacity:0.6"></div>
+    <div class="deco-dot" style="opacity:0.3"></div>
+    <div class="deco-line"></div>
+  </div>
+
+  <div class="header">
+    ไหนๆก็กดเข้ามาแร่ว ลองอ่านสักหน่อยนะครับ แหะ
+  </div>
+
+  <div class="body-text">สวัสดีี สุขสันต์วันเกิดอีกรอบนะครับบ ช่วงนี้คุณเป็นไงบ้างงสบายดีมะะ คิดถึงกันอ๊ะป่าวว เราน่ะคิดถึงคุณมากๆ มากที่สุดเลย ก็ตามเพลงอ่ะเนอะะ
+เรายังชอบคุณเหมือนวันแรกที่ได้ชอบ รักคุณเหมือนวันแรกที่ได้รัก ถึงแม้ว่าคุณจะรักเราน้อยลงไปแล้วก็ตามเถอะะ เห้ออ ก็ทำใจอยากอยู่น่า แต่มันก็อาจจะดีก็ดะ
+เพราะช่วงนี้เรายุ่งสุดๆ ได้พักแค่ตอนกลางคืนเอง แบบอยู่ดึกเลยแหละ โดนบังคับอ่านหนังสือน่ะ แหะ แต่ช่วงนี้เรามีเรื่องอยากจะเล่าเยอะมากกเลย
+บางทีเจอเรื่องเล็กๆน้อยๆก็อยากจะเล่า จนเราเผลอกดเข้าแชทคุณตลอดเลยรู้มะ ลืมตัวทุกทีเลยเราน่ะ เรายังชินกับการเปิดเข้าไอจีบ่อยๆอยู่เลยย
+คนมันไม่ชินอ่ะเนาะ แต่ก็ช่วยไม่ได้ คุณก็ไม่ชินกับการที่มาบอกเราว่าจะทำอะไรนี่เนาะะ เราเข้าใจเลยย แต่ก็อาจจะดีเหมือนเราบอกก็ได้ รึป่าวนะ เราอ่านหนังสือนานก็จริง แต่ก็ชอบสลับจอมาเช้คแชท บ้ามากเลยเราน่ะ
+มันจะดีจริงๆใช่มั้ยนะแบบนี้ พูดตรงๆเลยว่าเราแม่งโคตรคิดถึงแกเลยว่ะ อยากให้กลับมานะ แต่ถ้ามาช่วงนี้ก็อาจจะเป็นแบบที่เราบอก อาจจะเวลาไม่ตกกันอีกเนาะ เผลอๆหนักกว่าเก่าด้วย แย่จังเลยแบบนี้
+จริงๆก็ตั้งใจว่าแบบ ถ้าเราติดมหาลัยแล้ว เราจะกลับมาจีบคุณใหม่อยู่ แต่ถึงตอนนั้นคุณอาจจะมีคนเข้ามาจีบเยอะมากแน่ๆ โตเป็นสาวม.ปลายแล้วด้วย ยิ่งน่ารักแล้วสวยแบบนี้อยู่ฮ็อตแน่ๆ พูดไปก็อดดูชุดม.ปลายเธอคนแรกๆเลยแหะ
+เราไม่รู้จะพูดอะไรต่อล่ะะ คุณเบื่อมะที่ต้องมานั่งอ่านอะไรยาวๆแบบนี้จากเรา เราเป็นคนพูดไปเรื่อยมากน่ะ บรรยายไปทั่วเลย ขอแค่ให้พูดในเรื่องที่เราถนัด มีเรื่องอย่างจะบอกคุณอยู่นะ
+จริงๆอ่ะ คือเราไม่อยากให้คุณเครียดกังวลนะครับ บางทีการปรึกษาคนอื่นก็ไม่ได้แย่นะ แต่แบบนี้ก็สมกับ infp ดีนะ คุณคิดว่าถ้าเล่าให้คนอื่นฟังแล้วเขาจะเสียใจด้วยช่ะมะล้า
+แต่ก็ไม่ใช่อย่างนั้น 100% หรอกนะ จริงๆเขาก็อาจจะให้คำปรึกษาที่ดีก็ได้ แต่ก็ไม่ต้องเชื่อทั้งหมดนะะ บางทีการเอาความรู้สึกตัวเองมาอ้างอิงก็ดีเหมือนกัน แต่คุณเชื่อเรา
+การได้ระบายกับคนที่สนิทจริงๆ มันดีกว่าเก็บไว้คนเดียวนะครับ สู้ๆนะะครับ ไม่เครียดไม่กังวลเน้ออ
+หมดแล้วครับเรื่องที่เค้าอยากจะบอก มีความสุขมากๆนะครับ ยิ้มเย้อๆนะ เค้ารักเธอเสมอนะครับบ</div>
+
+  <div class="footer-note">
+    <div class="music-note">
+      <div class="music-bar">
+        <span style="height: 6px;"></span>
+        <span style="height: 10px;"></span>
+        <span style="height: 8px;"></span>
+        <span style="height: 14px;"></span>
+        <span style="height: 9px;"></span>
+      </div>
+      เปิดเพลงไว้นะ
+    </div>
+  </div>
+</div>
+
+<audio id="bgm" autoplay muted>
+  <source src="Download-_3_.mp3" type="audio/mpeg">
+</audio>
+<script>
+  const music = document.getElementById("bgm");
+  document.addEventListener("click", () => {
+    music.muted = false;
+    music.play();
+  }, { once: true });
+</script>
+
+</body>
+</html>
